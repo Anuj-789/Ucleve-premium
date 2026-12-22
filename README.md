@@ -53,6 +53,23 @@ The main idea is simple: customers who become part of the premium membership pro
 The platform encourages people to recycle responsibly while enjoying additional membership advantages.
 
 ---
+## 🏠 Ucleve Premium Homepage
+
+<p align="center">
+  <img src="photo/homess.png" width="90%" alt="Ucleve Premium Homepage"/>
+</p>
+
+The homepage introduces the premium membership experience and highlights the additional benefits available to preferred customers.
+
+---
+## 🎖️ Premium Membership Certificate
+
+<p align="center">
+  <img src="photo/membership-cerificate.png" width="85%" alt="Ucleve Premium Membership Certificate"/>
+</p>
+
+Ucleve Premium provides members with a digital membership certificate to recognize their participation in the recycling initiative.
+
 
 ## 🏆 Premium Membership Benefits
 
@@ -62,43 +79,16 @@ The platform encourages people to recycle responsibly while enjoying additional 
 
 ### 💰 1. Better Scrap Rates
 
-- Preferential pricing for premium members.
-- Better rate consideration based on scrap type, quality and quantity.
-- Priority pricing consideration for regular customers.
-
 ### 🚚 2. Priority Doorstep Pickup
-
-- Higher pickup preference.
-- Priority scheduling and coordination.
-- Convenient doorstep scrap collection.
 
 ### ⚡ 3. Faster Services
 
-- Faster response to customer enquiries.
-- Priority communication.
-- Improved service coordination.
-
 ### 💎 4. Premium Membership Recognition
-
-- Personalized membership certificate.
-- Recognition as a Ucleve Premium member.
-- Digital certificate that members can download and keep.
 
 ### 🌱 5. Environment-Friendly Benefits
 
-- Encourage responsible scrap recycling.
-- Support waste reduction.
-- Contribute towards a cleaner and greener environment.
-
 ---
 
-## 🎖️ Premium Membership Certificate
-
-<p align="center">
-  <img src="photo/membership-cerificate.jpg" width="85%" alt="Ucleve Premium Membership Certificate"/>
-</p>
-
-Ucleve Premium provides members with a digital membership certificate to recognize their participation in the recycling initiative.
 
 ### Certificate Features
 
@@ -109,16 +99,6 @@ Ucleve Premium provides members with a digital membership certificate to recogni
 - Ucleve branding and authorized representative signature.
 
 The certificate represents membership recognition and participation in the recycling mission.
-
----
-
-## 🏠 Ucleve Premium Homepage
-
-<p align="center">
-  <img src="photo/homess.jpg" width="90%" alt="Ucleve Premium Homepage"/>
-</p>
-
-The homepage introduces the premium membership experience and highlights the additional benefits available to preferred customers.
 
 ---
 

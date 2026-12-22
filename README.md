@@ -53,15 +53,6 @@ The main idea is simple: customers who become part of the premium membership pro
 The platform encourages people to recycle responsibly while enjoying additional membership advantages.
 
 ---
-## 🏠 Ucleve Premium Homepage
-
-<p align="center">
-  <img src="photo/homess.png" width="90%" alt="Ucleve Premium Homepage"/>
-</p>
-
-The homepage introduces the premium membership experience and highlights the additional benefits available to preferred customers.
-
----
 ## 🎖️ Premium Membership Certificate
 
 <p align="center">
@@ -71,7 +62,7 @@ The homepage introduces the premium membership experience and highlights the add
 Ucleve Premium provides members with a digital membership certificate to recognize their participation in the recycling initiative.
 
 
-## 🏆 Premium Membership Benefits
+## Premium Membership Benefits
 
 <p align="center">
   <img src="https://img.shields.io/badge/PREMIUM_CUSTOMER-PRIORITY_ACCESS-191970?style=for-the-badge"/>
@@ -102,7 +93,7 @@ The certificate represents membership recognition and participation in the recyc
 
 ---
 
-## ✨ Key Features
+##  Key Features
 
 - 💎 Premium membership concept.
 - 💰 Better pricing preference for premium customers.

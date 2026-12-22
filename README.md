@@ -65,7 +65,7 @@ The homepage introduces the premium membership experience and highlights the add
 ## 🎖️ Premium Membership Certificate
 
 <p align="center">
-  <img src="photo/membership-cerificate.png" width="85%" alt="Ucleve Premium Membership Certificate"/>
+  <img src="photo/membership-certificate.png" width="80%" alt="Ucleve Premium Membership Certificate"/>
 </p>
 
 Ucleve Premium provides members with a digital membership certificate to recognize their participation in the recycling initiative.
